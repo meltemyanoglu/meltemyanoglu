@@ -1,5 +1,3 @@
-<img width="1155" height="96" alt="tools" src="https://github.com/user-attachments/assets/e729c4ca-7b14-4331-9b7f-e4a08c59b57b" />
-[Uploading DEVICON-LICENSE.txt…]()
 
 <img width="1200" height="370" alt="midnight" src="https://github.com/user-attachments/assets/9baf2564-b944-44f0-aef8-509386bb2ad7" />
 
@@ -10,7 +8,9 @@ For my MSc at the University of Padua, I explored how to generate music based on
 
 Based in Italy and open to junior roles and graduate programs across Europe, including remote opportunities.
 
-<img src="./assets/tools.png" width="385" alt="Python, PyTorch, Flutter, Dart, React, TypeScript, Git and Figma">
+<img width="1155" height="96" alt="tools" src="https://github.com/user-attachments/assets/e729c4ca-7b14-4331-9b7f-e4a08c59b57b" />
+
+
 
 ## Selected work
 
