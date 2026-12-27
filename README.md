@@ -1,7 +1,6 @@
-<img width="1155" height="96" alt="tools" src="https://github.com/user-attachments/assets/da562808-ee8a-41ef-bdbf-3b3996bd2673" />
+
 <img width="1200" height="370" alt="midnight" src="https://github.com/user-attachments/assets/9baf2564-b944-44f0-aef8-509386bb2ad7" />
 
-<img src="./assets/midnight.jpg" width="100%" alt="Meltem Yanoglu — Software Engineering & Applied AI">
 
 **I build mobile apps and explore how AI can support everyday tasks.**
 
